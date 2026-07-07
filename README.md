@@ -48,8 +48,6 @@ The experimental results demonstrate that while the baseline model achieves the 
 ## 🖼️ Qualitative Results (Visual Comparison)
 The following visual comparison demonstrates the network's ability to correct severe color distortions and improve underwater visibility.
 
-*(Left: Degraded Input | Middle: DICAM Enhanced Output | Right: Ground Truth)*
-
 <p align="center">
   <img src="results-comp/results_comparison.png" alt="Underwater Image Enhancement Comparison" width="800">
 </p>
