@@ -39,9 +39,20 @@ The experimental results demonstrate that while the baseline model achieves the 
 
 | Method | SSIM | PSNR | MSE | UIQM | UCIQE |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Baseline DICAM** | **0.8783** | **25.7193** | **0.00378** | 2.7310 | 0.5069 | 
+| **Baseline DICAM** | 0.8783 | 25.7193 | 0.00378 | 2.7310 | 0.5069 | 
 | **DICAM Charbonnier Loss** | 0.8754 | 25.4901 | 0.00397 | 2.7063 | 0.5130 | 
-| **120-Epoch DICAM + Fine-Tuning** | 0.8642 | 24.6425 | 0.00483 | 2.7063 | **0.5138** | 
+| **120-Epoch DICAM + Fine-Tuning** | 0.8642 | 24.6425 | 0.00483 | 2.7063 | 0.5138 | 
+
+---
+
+## 🖼️ Qualitative Results (Visual Comparison)
+The following visual comparison demonstrates the network's ability to correct severe color distortions and improve underwater visibility.
+
+*(Left: Degraded Input | Middle: DICAM Enhanced Output | Right: Ground Truth)*
+
+<p align="center">
+  <img src="results-comp/results_comparison.png" alt="Underwater Image Enhancement Comparison" width="800">
+</p>
 
 ---
 
