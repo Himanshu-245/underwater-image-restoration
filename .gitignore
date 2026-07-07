@@ -1,0 +1,28 @@
+# 1. Python Environment & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 2. Datasets & Compressed Files
+*.tar
+*.tar.gz
+*.zip
+*.rar
+GTr/
+Inp/
+Result-Charloss/results
+Result-initial/results
+Results-final/EUVP_DICAM
+Results-finetune/EUVP_DICAM
+
+tree_2.txt
+
+# 3. Model Weights & Checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# 4. OS Specific (macOS / Linux Mint temp files)
+.DS_Store
+*~
+.directory
